@@ -397,6 +397,7 @@ addresses entirely — closing [[Normalize-Paths-Everywhere]].
 
 ## Related
 
+- [VC-Homebase-Harness](https://github.com/orgs/lossless-group/projects/20) (lossless-group project 20): the GitHub project tracking Homebase work
 - [[Normalize-Paths-Everywhere]] — the measurement that makes this a proxy
 - [[lossless-at-path-based-homebase]] — the path model this completes
 - [[Per-Client-Stack-Deployment-Spec-Twenty-First]] — D1–D10, and the Phase 6 gate
