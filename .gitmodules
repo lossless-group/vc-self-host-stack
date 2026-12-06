@@ -38,3 +38,7 @@
 	url = https://github.com/lossless-group/cal.diy.git
 	branch = main
 	update = merge
+[submodule "core/homebase"]
+	path = core/homebase
+	url = https://github.com/lossless-group/vc-homebase-harness.git
+	branch = development
